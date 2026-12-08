@@ -14,15 +14,17 @@ No framework, build step, or package installation is required.
 ## Features
 
 - Responsive layout for desktop and mobile screens
+- Dedicated Programs page linked from the homepage navigation and program call to action
 - Mobile navigation that opens and closes with its menu button, closes after a link is selected, and can be dismissed with Escape
 - Smooth scrolling for in-page links
 - Visible keyboard focus indicators
 - Reduced-motion support for visitors who request less animation
-- Program and internship sections with calls to action
+- Program and internship sections with calls to action, hover feedback, and expandable program summaries
 
 ## Project files
 
 - `index.html` — page structure, content, links, and mobile menu behavior
+- `programs.html` — Data Analytics and Web Development learning pathways
 - `style.css` — visual styles, responsive breakpoints, and interaction states
 - `images/techbridge-logo-source.jpeg` — supplied logo artwork
 - `images/techbridge-logo.png` — logo used in the header and footer
@@ -30,7 +32,7 @@ No framework, build step, or package installation is required.
 
 ## Run locally
 
-Open `index.html` in a browser. The page can also be served with any basic static file server.
+Open `index.html` in a browser to view the homepage. Open `programs.html` to view the programs page. The pages can also be served with any basic static file server.
 
 ## Official links used
 
