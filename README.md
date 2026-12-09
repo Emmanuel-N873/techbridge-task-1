@@ -1,45 +1,47 @@
-# TechBridge Homepage
+# TechBridge Website
 
-A responsive homepage for TechBridge by Baselink Services Limited. The page introduces the organization, its Data Analytics and Web Development programs, and its 30-day practical internship.
+A responsive website for TechBridge by Baselink Services Limited. It introduces the organization, its Data Analytics and Web Development learning pathways, and its practical internship.
 
 ## Built with
 
 - HTML5 for page structure and content
-- CSS3 for layout, responsive styling, hover feedback, and focus states
-- Vanilla JavaScript for the mobile navigation menu
+- CSS3 for responsive layouts, visual styling, hover feedback, and hero animations
+- Vanilla JavaScript for accessible mobile navigation
 - Sora typography, loaded from Google Fonts
 
-No framework, build step, or package installation is required.
+No framework, animation library, build step, or package installation is required.
 
 ## Features
 
-- Responsive layout for desktop and mobile screens
-- Dedicated Programs page linked from the homepage navigation and program call to action
-- Mobile navigation that opens and closes with its menu button, closes after a link is selected, and can be dismissed with Escape
-- Smooth scrolling for in-page links
-- Visible keyboard focus indicators
-- Reduced-motion support for visitors who request less animation
-- Program and internship sections with calls to action, hover feedback, and expandable program summaries
+- Responsive homepage and dedicated Programs page
+- Mobile navigation on both pages, with list and close icons, Escape-key support, and automatic closing after a link is selected
+- TechBridge logo in the header and footer, plus a branded favicon
+- Homepage hero illustration with stationary elliptical tracks and glowing particles that travel along them
+- Layered orbit sections that let the particles move behind and in front of the central T logo
+- Subtle particle twinkle and reduced-motion support
+- Homepage pathway cards for Data Analytics and Web Development, with hover feedback and expandable details
+- Internship information and application calls to action
+- Smooth in-page navigation and visible keyboard focus indicators
 
 ## Project files
 
-- `index.html` — page structure, content, links, and mobile menu behavior
+- `index.html` — homepage content, navigation, hero illustration, and program summaries
 - `programs.html` — Data Analytics and Web Development learning pathways
-- `style.css` — visual styles, responsive breakpoints, and interaction states
-- `images/techbridge-logo-source.jpeg` — supplied logo artwork
+- `style.css` — visual styles, responsive breakpoints, navigation states, and hero animations
 - `images/techbridge-logo.png` — logo used in the header and footer
-- `images/favicon.png` — page favicon
+- `images/favicon.png` — browser favicon
+- `images/list.png` and `images/close.png` — mobile navigation icons
+- `images/techbridge-logo-source.jpeg` — source logo artwork
 
 ## Run locally
 
-Open `index.html` in a browser to view the homepage. Open `programs.html` to view the programs page. The pages can also be served with any basic static file server.
+Open `index.html` in a browser to view the homepage and `programs.html` to view the Programs page. You can also serve the folder with any basic static file server.
 
-## Official links used
+## Official links
 
 - Internship application: https://forms.gle/8EbdSy5ttGfLZfjv5
 - WhatsApp community: https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS
 - LinkedIn: https://www.linkedin.com/company/techbridge-services/
 - Facebook: https://www.facebook.com/p/Baselink-Services-100066771475783/
 
-The internship submission form is intentionally not linked from the public homepage; interns use it for their final project submission.
-# techbridge-task-1
+The internship submission form is intentionally not linked from the public website; interns use it for their final project submission.
