@@ -8,7 +8,7 @@
   --tasks-line: #dfe8f2;
 }
 .tasks-nav-wrap { position: relative; }
-.tasks-desktop-nav { display: flex; align-items: center; gap: 34px; color: #4d5f75; font-size: 15px; font-weight: 500; }
+.tasks-desktop-nav { display: flex; align-items: center; gap: 34px; color: #4d5f75; font-size: 14px; font-weight: 500; }
 .tasks-desktop-nav a { transition: color .2s; }
 .tasks-desktop-nav a:hover, .tasks-desktop-nav a[aria-current="page"] { color: var(--tasks-blue); }
 .tasks-mobile-nav { display: none; }
