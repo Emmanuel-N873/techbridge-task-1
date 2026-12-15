@@ -15,6 +15,9 @@ No framework, animation library, build step, or package installation is required
 
 - Responsive homepage and dedicated Programs page
 - Internship Tasks experience with an eight-step, 30-day learning roadmap and detailed expandable assignment briefs
+- Interactive Internship Roadmap with Data Analytics and Web Development tracks, each containing eight official assignments
+- Vanilla JavaScript track switching that updates selected states, milestone labels, introduction days, previews, and task details without reloading
+- Cinematic navy roadmap styling with a responsive curved SVG path, glowing milestone buttons, hover previews, responsive task-detail panels, and reduced-motion support
 - Mobile navigation across all pages, with list and close icons, Escape-key support on the existing pages, and native disclosure controls on the Internship Tasks page
 - Responsive, JavaScript-free mobile navigation on the Internship Tasks page
 - TechBridge logo in the header and footer, plus a branded favicon
@@ -33,8 +36,11 @@ No framework, animation library, build step, or package installation is required
 - `index.html` — homepage content, navigation, hero illustration, and program summaries
 - `programs.html` — Data Analytics and Web Development learning pathways
 - `tasks.html` — eight-task TechBridge internship roadmap
+- `roadmap.html` — interactive two-track roadmap with eight clickable task milestones
 - `style.css` — visual styles, responsive breakpoints, navigation states, and hero animations
 - `tasks.css` — page-specific layout, timeline, expandable briefs, difficulty progression, and responsive navigation styles
+- `roadmap.css` — curved route, milestone states, task previews, detail panel, and responsive layouts
+- `roadmap.js` — official task data, SVG route, track switching, milestone interactions, and task details
 - `images/techbridge-logo.png` — logo used in the header and footer
 - `images/favicon.png` — browser favicon
 - `images/list.png` and `images/close.png` — mobile navigation icons
@@ -42,7 +48,7 @@ No framework, animation library, build step, or package installation is required
 
 ## Run locally
 
-Open `index.html` in a browser to view the homepage, `programs.html` to view the Programs page, and `tasks.html` to view the Internship Tasks roadmap. You can also serve the folder with any basic static file server.
+Open `index.html` in a browser to view the homepage, `programs.html` to view the Programs page, `tasks.html` to view the Internship Tasks experience, and `roadmap.html` to explore both interactive internship tracks. You can also serve the folder with any basic static file server.
 
 ## Official links
 
