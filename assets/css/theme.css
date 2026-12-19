@@ -1,0 +1,200 @@
+﻿/* Shared site-wide light/dark theme and navigation control. */
+.theme-toggle {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid #2c3d56;
+  border-radius: 999px;
+  background: #101c30;
+  color: #f1f5fb;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s, transform .2s;
+}
+.theme-toggle:hover { transform: translateY(-1px); border-color: #6b88ad; background: #172843; }
+.theme-toggle:focus-visible { outline: 3px solid #55c7f4; outline-offset: 3px; }
+.theme-toggle-icon { font-size: 15px; line-height: 1; }
+.nav-wrap { column-gap: clamp(36px, 5vw, 88px); }
+.primary-nav { gap: clamp(14px, 1.15vw, 22px); font-size: 13px; }
+.tasks-desktop-nav { gap: clamp(14px, 1.15vw, 22px); font-size: 13px; }
+.primary-nav .theme-toggle,
+.tasks-desktop-nav .theme-toggle { flex: 0 0 auto; }
+.tasks-mobile-links .theme-toggle { margin: 3px 9px 0; }
+
+body[data-theme="dark"] { color: #dce8f5; background: #081a2e; }
+body[data-theme="dark"] .announcement { background: #102b49; color: #c7d8eb; }
+body[data-theme="dark"] .announcement a { color: #70c6ff; }
+body[data-theme="dark"] .site-header { border-color: #1c3856; background: rgba(7,23,42,.96); }
+body[data-theme="dark"] .primary-nav,
+body[data-theme="dark"] .tasks-desktop-nav { color: #d3e3f4; }
+body[data-theme="dark"] .primary-nav > a:not(.button),
+body[data-theme="dark"] .tasks-desktop-nav > a { color: #d3e3f4; }
+body[data-theme="dark"] .primary-nav > a[aria-current="page"],
+body[data-theme="dark"] .tasks-desktop-nav > a[aria-current="page"] { color: #75caff; }
+body[data-theme="dark"] .primary-nav.is-open,
+body[data-theme="dark"] .tasks-mobile-links { border-color: #25415f; background: #091d34; }
+body[data-theme="dark"] .primary-nav > a:not(.button) { background: transparent; }
+body[data-theme="dark"] .primary-nav > a:not(.button):hover,
+body[data-theme="dark"] .primary-nav > a:not(.button):focus-visible,
+body[data-theme="dark"] .tasks-mobile-links a:hover,
+body[data-theme="dark"] .tasks-mobile-links a:focus-visible { background: #142f4d; color: #75caff; }
+body[data-theme="dark"] .tasks-mobile-links a { color: #d3e3f4; }
+body[data-theme="dark"] .tasks-mobile-links a[aria-current="page"] { background: #142f4d; color: #75caff; }
+body[data-theme="dark"] .menu-toggle,
+body[data-theme="dark"] .tasks-mobile-nav > summary { border-color: #355372; background: #102b49; color: #a8dfff; }
+
+body[data-theme="dark"] .program-section,
+body[data-theme="dark"] .community-section,
+body[data-theme="dark"] .programs-cta-section,
+body[data-theme="dark"] .choose-program,
+body[data-theme="dark"] .task-roadmap-section,
+body[data-theme="dark"] .tasks-closing,
+body[data-theme="dark"] .challenge-tracks,
+body[data-theme="dark"] .challenge-browser,
+body[data-theme="dark"] .challenge-cta-section { background: #081a2e; }
+body[data-theme="dark"] h2,
+body[data-theme="dark"] .program-info h3,
+body[data-theme="dark"] .pathway-card h3,
+body[data-theme="dark"] .pathway-card > h4,
+body[data-theme="dark"] .skills-panel h4,
+body[data-theme="dark"] .learning-list h5,
+body[data-theme="dark"] .task-card h3 { color: #edf5ff; }
+body[data-theme="dark"] .intro-copy p,
+body[data-theme="dark"] .section-heading > p,
+body[data-theme="dark"] .program-info p,
+body[data-theme="dark"] .pathway-summary,
+body[data-theme="dark"] .learning-list p,
+body[data-theme="dark"] .skills-panel p,
+body[data-theme="dark"] .choice-card p,
+body[data-theme="dark"] .task-description { color: #b0c2d7; }
+body[data-theme="dark"] .program-card,
+body[data-theme="dark"] .pathway-card,
+body[data-theme="dark"] .choice-card,
+body[data-theme="dark"] .community-panel,
+body[data-theme="dark"] .task-card,
+body[data-theme="dark"] .tasks-closing-panel { border-color: #25415f; background: #0d2541; color: #dce8f5; }
+body[data-theme="dark"] .program-card,
+body[data-theme="dark"] .pathway-card,
+body[data-theme="dark"] .task-card,
+body[data-theme="dark"] .tasks-closing-panel { box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+body[data-theme="dark"] .program-more p,
+body[data-theme="dark"] .program-more summary { color: #77c9ff; }
+body[data-theme="dark"] .skills-panel,
+body[data-theme="dark"] .brief-section,
+body[data-theme="dark"] .brief-scope { border-color: #294968; background: #122d49; }
+body[data-theme="dark"] .brief-section h4,
+body[data-theme="dark"] .brief-section p,
+body[data-theme="dark"] .brief-section ul,
+body[data-theme="dark"] .technology-group > b { color: #c3d4e7; }
+body[data-theme="dark"] .task-tags span { background: #173553; color: #c2d5e9; }
+body[data-theme="dark"] .task-card-bottom,
+body[data-theme="dark"] .task-details,
+body[data-theme="dark"] .value-strip { border-color: #294968; }
+body[data-theme="dark"] .value-item b { color: #e6f0fb; }
+body[data-theme="dark"] .value-item small { color: #a9bfd5; }
+body[data-theme="dark"] .challenge-theme-toggle { color: #f1f5fb; }
+
+@media (max-width: 1024px) {
+  .nav-wrap { column-gap: 14px; }
+  .primary-nav { font-size: 14px; }
+  .primary-nav .theme-toggle { display: none; }
+  .primary-nav .button { display: none; }
+  .mobile-header-actions,
+  .tasks-mobile-actions { gap: 6px; }
+  .mobile-header-actions .mobile-header-theme-toggle,
+  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 36px; gap: 4px; padding-inline: 8px; font-size: 10px; }
+  .mobile-header-actions .theme-toggle-icon,
+  .tasks-mobile-actions .theme-toggle-icon { font-size: 12px; }
+}
+@media (max-width: 700px) {
+  .nav-wrap { column-gap: 12px; }
+  .tasks-mobile-links .theme-toggle { margin-left: 9px; }
+}
+@media (max-width: 390px) {
+  .brand-logo { width: 110px; }
+  .mobile-header-actions,
+  .tasks-mobile-actions { gap: 4px; }
+  .mobile-header-actions .mobile-apply,
+  .tasks-mobile-actions .tasks-mobile-apply { min-width: 88px; min-height: 38px; gap: 5px; padding-inline: 7px; font-size: 10px; }
+  .mobile-header-actions .mobile-header-theme-toggle,
+  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 34px; gap: 3px; padding-inline: 6px; font-size: 10px; }
+  .mobile-header-actions .theme-toggle-icon,
+  .tasks-mobile-actions .theme-toggle-icon { font-size: 11px; }
+  .menu-toggle,
+  .tasks-mobile-nav > summary { width: 40px; height: 40px; }
+}
+@media (max-width: 350px) {
+  .brand-logo { width: 98px; }
+  .mobile-header-actions .mobile-apply,
+  .tasks-mobile-actions .tasks-mobile-apply { min-width: 82px; min-height: 36px; padding-inline: 5px; font-size: 10px; }
+  .menu-toggle,
+  .tasks-mobile-nav > summary { width: 38px; height: 38px; }
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .nav-wrap { column-gap: 22px; }
+  .brand-logo { width: 165px; }
+  .primary-nav,
+  .tasks-desktop-nav { gap: 10px; font-size: 12px; }
+  .primary-nav .theme-toggle,
+  .tasks-desktop-nav .theme-toggle { min-height: 36px; padding-inline: 9px; }
+}
+/* Light treatment for the roadmap page, whose default design is intentionally dark. */
+body[data-theme="light"].roadmap-page { color: #243a53; background: #f4f8fc; }
+body[data-theme="light"].roadmap-page .announcement { background: #eaf4ff; color: #315475; }
+body[data-theme="light"].roadmap-page .announcement a { color: #1264d9; }
+body[data-theme="light"].roadmap-page .site-header { border-color: #e4ebf3; background: rgba(255,255,255,.96); }
+body[data-theme="light"].roadmap-page .primary-nav { color: #4d5f75; }
+body[data-theme="light"].roadmap-page .primary-nav > a:not(.button) { color: #4d5f75; }
+body[data-theme="light"].roadmap-page .primary-nav > a[aria-current="page"],
+body[data-theme="light"].roadmap-page .primary-nav > a:hover { color: #2878f0; }
+body[data-theme="light"].roadmap-page .roadmap-hero { background: radial-gradient(ellipse at 76% 48%,rgba(73,151,222,.14),transparent 38%),linear-gradient(112deg,#f4f8fc,#eaf3fc); }
+body[data-theme="light"].roadmap-page .roadmap-hero h1 { color: #102d4d; }
+body[data-theme="light"].roadmap-page .roadmap-intro { color: #526980; }
+body[data-theme="light"].roadmap-page .roadmap-hero-meta { border-color: #cfdeed; color: #5e7690; }
+body[data-theme="light"].roadmap-page .roadmap-overline { border-color: #bbd9ed; background: #e3f3fb; color: #267092; }
+body[data-theme="light"].roadmap-page .roadmap-section { background: #f4f8fc; }
+body[data-theme="light"].roadmap-page .roadmap-section-heading h2 { color: #102d4d; }
+body[data-theme="light"].roadmap-page .roadmap-section-heading > p { color: #60748b; }
+body[data-theme="light"].roadmap-page .track-option { border-color: #d9e5f1; background: #fff; color: #253f5a; box-shadow: 0 8px 22px rgba(19,49,82,.06); }
+body[data-theme="light"].roadmap-page .track-option-copy strong { color: #173451; }
+body[data-theme="light"].roadmap-page .track-option-copy small { color: #60748b; }
+body[data-theme="light"].roadmap-page .track-option.is-selected { background: #f1f8ff; }
+body[data-theme="light"].roadmap-page .roadmap-view-heading h3 { color: #173451; }
+body[data-theme="light"].roadmap-page .roadmap-task-count,
+body[data-theme="light"].roadmap-page .day-track-heading,
+body[data-theme="light"].roadmap-page .day-track-note { color: #60748b; }
+body[data-theme="light"].roadmap-page .day-track { border-color: #d9e5f1; background: #fff; box-shadow: 0 8px 22px rgba(19,49,82,.05); }
+body[data-theme="light"].roadmap-page .day-track-list li { color: #526980; }
+body[data-theme="light"].roadmap-page .day-track-list li span { border-color: #fff; }
+body[data-theme="light"].roadmap-page .roadmap-stage { border-color: #cbd9e8; background: radial-gradient(ellipse at 51% 48%,rgba(84,160,221,.13),transparent 55%),linear-gradient(145deg,#edf5fc,#e3edf8); box-shadow: 0 20px 48px rgba(19,49,82,.12); }
+body[data-theme="light"].roadmap-page .milestone-label { border-color: rgba(115,151,186,.32); background: rgba(255,255,255,.94); box-shadow: 0 8px 20px rgba(19,49,82,.12); }
+body[data-theme="light"].roadmap-page .milestone-label-title { color: #183653; }
+body[data-theme="light"].roadmap-page .milestone-label-day { color: #5f7690; }
+body[data-theme="light"].roadmap-page .roadmap-detail-panel { border-color: #d3e0ed; background: linear-gradient(145deg,#fff,#edf5fc); box-shadow: 0 16px 38px rgba(19,49,82,.12); }
+body[data-theme="light"].roadmap-page .roadmap-detail-panel h3 { color: #173451; }
+body[data-theme="light"].roadmap-page .roadmap-detail-description,
+body[data-theme="light"].roadmap-page .roadmap-end-note { color: #526980; }
+body[data-theme="light"].roadmap-page .roadmap-detail-close { border-color: #d3e0ed; background: #f4f8fc; color: #31516f; }
+body[data-theme="light"].roadmap-page .roadmap-preview { background: linear-gradient(145deg,rgba(255,255,255,.98),rgba(237,245,252,.98)); box-shadow: 0 15px 40px rgba(19,49,82,.2); }
+body[data-theme="light"].roadmap-page .roadmap-preview h4 { color: #173451; }
+body[data-theme="light"].roadmap-page .roadmap-preview p { color: #526980; }
+body[data-theme="light"].roadmap-page .roadmap-cta { background: #f4f8fc; }
+body[data-theme="light"].roadmap-page .roadmap-cta-panel { border-color: #d6e3f0; background: linear-gradient(120deg,#e9f3fc,#f8fbfe); box-shadow: 0 14px 36px rgba(19,49,82,.08); }
+body[data-theme="light"].roadmap-page .roadmap-cta-panel h2 { color: #173451; }
+body[data-theme="light"].roadmap-page .roadmap-cta-panel p { color: #526980; }
+@media (max-width: 1024px) {
+  body[data-theme="dark"] .primary-nav { border-color: #25415f; background: #091d34; }
+  body[data-theme="dark"] .primary-nav > a:not(.button) { background: transparent; }
+  body[data-theme="dark"] .primary-nav > a:not(.button):hover,
+  body[data-theme="dark"] .primary-nav > a:not(.button):focus-visible { background: #142f4d; }
+  body[data-theme="light"].roadmap-page .primary-nav { background: #fff; }
+  body[data-theme="light"].roadmap-page .primary-nav > a:not(.button) { background: #fff; }
+  body[data-theme="light"].roadmap-page .primary-nav > a:not(.button):hover { background: #edf5ff; }
+}

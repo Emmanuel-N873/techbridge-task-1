@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore practical Data Analytics and Web Development challenges from TechBridge, filter by track or difficulty, and view each challenge brief.">
+  <meta name="theme-color" content="#071b35">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png?v=2" sizes="64x64">
+  <title>Challenge Hub | TechBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/challenges.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+</head>
+<body class="challenges-page">
+  <div class="announcement">
+    <span class="announcement-dot" aria-hidden="true"></span>
+    <span>Build practical skills. Prepare for real-world opportunities.</span>
+    <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Explore the internship <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#home">
+        <img class="brand-logo" src="./assets/images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited">
+      </a>
+      <div class="mobile-header-actions">
+        <a class="button button-small mobile-apply" href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply now <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle mobile-header-theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+          <img class="menu-icon menu-icon-list" src="./assets/images/list.png" alt="" aria-hidden="true">
+          <img class="menu-icon menu-icon-close" src="./assets/images/close.png" alt="" aria-hidden="true">
+        </button>
+      </div>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="challenges.html" aria-current="page">Challenge Hub</a>
+        <a href="tasks.html">Internship Tasks</a>
+        <a href="roadmap.html">Internship Roadmap</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button>
+        <a class="button button-small" href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply now <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="challenge-hero" id="top">
+      <div class="container challenge-hero-content">
+        <div class="challenge-hero-copy">
+          <div class="eyebrow light"><span class="eyebrow-line"></span> LEARN · BUILD · GROW</div>
+          <p class="challenge-overline"><span class="challenge-status-dot" aria-hidden="true"></span> PRACTICAL LEARNING, PUT TO THE TEST</p>
+          <h1>TechBridge <span>Challenge Hub.</span></h1>
+          <p class="challenge-intro">Explore practical challenges designed to help TechBridge interns apply their skills and gain real-world experience. Choose a track, find a level that suits you, and open a brief to see what you’ll build.</p>
+          <a class="button button-primary" href="#challenge-browser">Browse challenges <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="challenge-summary" aria-label="Challenge Hub summary">
+          <span class="challenge-summary-label">CHALLENGE LIBRARY</span>
+          <div class="challenge-summary-number" id="challenge-total-count">08</div>
+          <h2>Practical briefs</h2>
+          <p>Two learning tracks. A range of skills and difficulty levels.</p>
+          <div class="challenge-track-tags"><span>Data Analytics</span><span>Web Development</span></div>
+          <div class="challenge-progress">
+            <div class="challenge-progress-heading"><span id="challenge-progress-label">Your progress</span><span id="challenge-progress-count">0 of 8 complete</span></div>
+            <div class="challenge-progressbar" id="challenge-progressbar" role="progressbar" aria-labelledby="challenge-progress-label" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="challenge-progress-fill"></span></div>
+            <p>Completion is saved in this browser.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="challenge-tracks section-pad" aria-labelledby="challenge-tracks-heading">
+      <div class="container">
+        <div class="section-heading challenge-section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> TWO PRACTICAL PATHWAYS</div>
+            <h2 id="challenge-tracks-heading">Choose a track to <span class="text-gradient">explore.</span></h2>
+          </div>
+          <p>Each track gives you a different way to solve realistic problems and build practical experience.</p>
+        </div>
+        <div class="challenge-track-overview">
+          <article class="track-overview-card analytics-track">
+            <div class="track-overview-kicker"><span aria-hidden="true">01</span> DATA ANALYTICS</div>
+            <h3>Turn information into useful decisions.</h3>
+            <p>Work with spreadsheets and structured data to find patterns, explain performance, and present evidence that helps a team decide what to do next.</p>
+            <ul aria-label="Data Analytics challenge skills"><li>Clean and organize data</li><li>Analyze trends</li><li>Build dashboards</li></ul>
+            <button class="track-overview-action" type="button" data-track-select="Data Analytics">Explore Data Analytics challenges <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="track-overview-card web-track">
+            <div class="track-overview-kicker"><span aria-hidden="true">02</span> WEB DEVELOPMENT</div>
+            <h3>Design and build useful web experiences.</h3>
+            <p>Create responsive interfaces and interactive features that help people complete real tasks, from discovering a business to managing their work.</p>
+            <ul aria-label="Web Development challenge skills"><li>Build responsive pages</li><li>Write interactive JavaScript</li><li>Design usable interfaces</li></ul>
+            <button class="track-overview-action" type="button" data-track-select="Web Development">Explore Web Development challenges <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge-browser section-pad" id="challenge-browser" aria-labelledby="challenge-heading">
+      <div class="container">
+        <div class="section-heading challenge-section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE CHALLENGES</div>
+            <h2 id="challenge-heading">Find your next <span class="text-gradient">build.</span></h2>
+          </div>
+          <p>Each brief gives you a practical goal, a clear outcome, and a chance to put your learning into action.</p>
+        </div>
+
+        <form class="challenge-filters" aria-label="Filter challenges">
+          <label class="challenge-filter challenge-search-filter">
+            <span>Search by challenge name</span>
+            <input id="challenge-search" name="search" type="search" placeholder="e.g. Sales Performance" autocomplete="off">
+          </label>
+          <label class="challenge-filter">
+            <span>Track</span>
+            <select id="track-filter" name="track">
+              <option value="all">All tracks</option>
+              <option value="Data Analytics">Data Analytics</option>
+              <option value="Web Development">Web Development</option>
+            </select>
+          </label>
+          <label class="challenge-filter">
+            <span>Difficulty</span>
+            <select id="difficulty-filter" name="difficulty">
+              <option value="all">All levels</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </label>
+          <label class="challenge-filter">
+            <span>Category</span>
+            <select id="category-filter" name="category">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+          <label class="challenge-filter">
+            <span>Sort by difficulty</span>
+            <select id="sort-filter" name="sort">
+              <option value="default">Default order</option>
+              <option value="difficulty-asc">Beginner to advanced</option>
+              <option value="difficulty-desc">Advanced to beginner</option>
+            </select>
+          </label>
+          <button class="challenge-reset" type="reset">Reset filters</button>
+          <p class="challenge-result-count" id="challenge-result-count" aria-live="polite" role="status"></p>
+        </form>
+
+        <div class="challenge-grid" id="challenge-grid"></div>
+        <p class="challenge-empty" id="challenge-empty" role="status" aria-live="polite" hidden>No challenges match your search and filters. Try a different search or reset the filters.</p>
+      </div>
+    </section>
+
+    <section class="challenge-cta-section">
+      <div class="container challenge-cta-panel">
+        <div>
+          <div class="eyebrow light"><span class="eyebrow-line"></span> READY TO LEARN BY DOING?</div>
+          <h2>Take your next step with TechBridge.</h2>
+          <p>Explore the learning tracks or find out more about the 30-day practical internship.</p>
+        </div>
+        <div class="challenge-cta-actions">
+          <a class="button button-primary" href="programs.html">Explore programs <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline-light" href="tasks.html">View internship tasks <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="challenge-modal" id="challenge-modal" hidden>
+    <div class="challenge-modal-backdrop" data-modal-dismiss="true"></div>
+    <section class="challenge-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-overview" tabindex="-1">
+      <header class="challenge-dialog-header">
+        <div>
+          <p class="challenge-dialog-kicker" id="modal-track"></p>
+          <h2 id="modal-title">Challenge details</h2>
+          <span class="challenge-difficulty" id="modal-difficulty"></span>
+        </div>
+        <button class="challenge-modal-close" id="challenge-modal-close" type="button" aria-label="Close challenge details">&times;</button>
+      </header>
+      <div class="challenge-dialog-content">
+        <section class="challenge-dialog-section">
+          <h3>Challenge overview</h3>
+          <p id="modal-overview"></p>
+        </section>
+        <section class="challenge-dialog-section">
+          <h3>Objective</h3>
+          <p id="modal-objective"></p>
+        </section>
+        <div class="challenge-dialog-columns">
+          <section class="challenge-dialog-section">
+            <h3>Skills required</h3>
+            <ul id="modal-skills"></ul>
+          </section>
+          <section class="challenge-dialog-section">
+            <h3>Recommended tools</h3>
+            <ul id="modal-tools"></ul>
+          </section>
+        </div>
+        <section class="challenge-dialog-section challenge-dialog-deliverable">
+          <h3>Deliverables</h3>
+          <p id="modal-deliverable"></p>
+        </section>
+        <div class="challenge-dialog-columns challenge-dialog-results">
+          <section class="challenge-dialog-section">
+            <h3>Estimated completion time</h3>
+            <p id="modal-time"></p>
+          </section>
+          <section class="challenge-dialog-section">
+            <h3>Expected result</h3>
+            <p id="modal-outcome"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html#home"><img class="brand-logo" src="./assets/images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited"></a>
+        <p>Bridging Learning to Real-World Experience.</p>
+      </div>
+      <div class="footer-col"><b>Explore</b><a href="index.html#about">About TechBridge</a><a href="programs.html">Programs</a><a href="challenges.html">Challenge Hub</a><a href="roadmap.html">Internship Roadmap</a></div>
+      <div class="footer-col"><b>Get in touch</b><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a><a href="index.html#contact">Contact TechBridge</a></div>
+      <div class="footer-cta"><span>READY TO BEGIN?</span><a href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply for the internship <b aria-hidden="true">↗</b></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 TechBridge by Baselink Services Limited.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <script src="./assets/js/navigation.js" defer></script>
+  <script src="./assets/js/theme.js" defer></script>
+  <script src="./assets/js/challenges.js" defer></script>
+</body>
+</html>

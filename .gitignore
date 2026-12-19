@@ -1,1 +1,11 @@
+﻿# IDE settings
 .vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated output (not currently used by this static site)
+node_modules/
+dist/

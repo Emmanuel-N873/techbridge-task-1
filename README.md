@@ -6,14 +6,17 @@ A responsive website for TechBridge by Baselink Services Limited. It introduces 
 
 - HTML5 for page structure and content
 - CSS3 for responsive layouts, visual styling, hover feedback, and hero animations
-- Vanilla JavaScript for accessible mobile navigation and an optional single-open task brief enhancement
+- Vanilla JavaScript for accessible mobile navigation, interactive challenge search and filters, accessible challenge details, and roadmap interactions
 - Sora typography, loaded from Google Fonts
 
 No framework, animation library, build step, or package installation is required.
 
 ## Features
 
-- Responsive homepage and dedicated Programs page
+- Responsive homepage, dedicated Programs page, and interactive Challenge Hub
+- Challenge Hub with eight practical briefs, track-specific styling, combined track/difficulty/category/search filters, difficulty sorting, and an accessible challenge details modal
+- Challenge Hub enhancements: browser-saved completion progress, a live result count, an empty state, and resettable filters
+- Shared dark/light theme control across all pages, with its selection retained while navigating the site
 - Internship Tasks experience with an eight-step, 30-day learning roadmap and detailed expandable assignment briefs
 - Interactive Internship Roadmap with Data Analytics and Web Development tracks, each containing eight official assignments
 - Vanilla JavaScript track switching that updates selected states, milestone labels, introduction days, previews, and task details without reloading
@@ -31,24 +34,45 @@ No framework, animation library, build step, or package installation is required
 - Internship information and application calls to action
 - Smooth in-page navigation and visible keyboard focus indicators
 
-## Project files
+## Project structure
 
-- `index.html` — homepage content, navigation, hero illustration, and program summaries
-- `programs.html` — Data Analytics and Web Development learning pathways
-- `tasks.html` — eight-task TechBridge internship roadmap
-- `roadmap.html` — interactive two-track roadmap with eight clickable task milestones
-- `style.css` — visual styles, responsive breakpoints, navigation states, and hero animations
-- `tasks.css` — page-specific layout, timeline, expandable briefs, difficulty progression, and responsive navigation styles
-- `roadmap.css` — curved route, milestone states, task previews, detail panel, and responsive layouts
-- `roadmap.js` — official task data, SVG route, track switching, milestone interactions, and task details
-- `images/techbridge-logo.png` — logo used in the header and footer
-- `images/favicon.png` — browser favicon
-- `images/list.png` and `images/close.png` — mobile navigation icons
-- `images/techbridge-logo-source.jpeg` — source logo artwork
+```text
+Tech-Bridge/
+|-- assets/
+|   |-- css/
+|   |   |-- style.css
+|   |   |-- theme.css
+|   |   |-- tasks.css
+|   |   |-- roadmap.css
+|   |   `-- challenges.css
+|   |-- js/
+|   |   |-- navigation.js
+|   |   |-- theme.js
+|   |   |-- tasks.js
+|   |   |-- roadmap.js
+|   |   `-- challenges.js
+|   `-- images/
+|       |-- techbridge-logo.png
+|       |-- favicon.png
+|       |-- list.png
+|       |-- close.png
+|       `-- source/
+|           |-- Logo.jpeg
+|           `-- techbridge-logo-source.jpeg
+|-- index.html
+|-- programs.html
+|-- tasks.html
+|-- roadmap.html
+|-- challenges.html
+|-- README.md
+`-- .gitignore
+```
+
+HTML pages stay in the project root for simple static hosting. Shared and page-specific styles are grouped in `assets/css`, page scripts in `assets/js`, and image assets in `assets/images`.
 
 ## Run locally
 
-Open `index.html` in a browser to view the homepage, `programs.html` to view the Programs page, `tasks.html` to view the Internship Tasks experience, and `roadmap.html` to explore both interactive internship tracks. You can also serve the folder with any basic static file server.
+Open `index.html` in a browser to view the homepage, `programs.html` to view the Programs page, `challenges.html` to explore and filter the challenge library, `tasks.html` to view the Internship Tasks experience, and `roadmap.html` to explore both interactive internship tracks. You can also serve the folder with any basic static file server.
 
 ## Official links
 

@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore the eight practical projects in the TechBridge 30-day web development internship, from a first homepage to a complete internship platform.">
   <meta name="theme-color" content="#071B35">
-  <link rel="icon" type="image/png" href="./images/favicon.png?v=2" sizes="64x64">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png?v=2" sizes="64x64">
   <title>Internship Tasks | TechBridge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./tasks.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/tasks.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
 </head>
 <body class="tasks-page">
   <div class="announcement tasks-announcement">
@@ -23,25 +24,29 @@
   <header class="site-header">
     <div class="container nav-wrap tasks-nav-wrap">
       <a class="brand" href="index.html#home">
-        <img class="brand-logo" src="./images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited">
+        <img class="brand-logo" src="./assets/images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited">
       </a>
       <nav class="tasks-desktop-nav" aria-label="Main navigation">
         <a href="index.html#home">Home</a>
         <a href="programs.html">Programs</a>
+        <a href="challenges.html">Challenge Hub</a>
         <a href="tasks.html" aria-current="page">Internship Tasks</a>
         <a href="roadmap.html">Internship Roadmap</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button>
       </nav>
       <div class="tasks-mobile-actions">
         <a class="button button-small tasks-mobile-apply" href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply now <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle tasks-mobile-theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button>
         <details class="tasks-mobile-nav">
           <summary aria-label="Toggle navigation">
-            <img class="tasks-menu-list" src="./images/list.png" alt="">
-            <img class="tasks-menu-close" src="./images/close.png" alt="">
+            <img class="tasks-menu-list" src="./assets/images/list.png" alt="">
+            <img class="tasks-menu-close" src="./assets/images/close.png" alt="">
             <span class="tasks-visually-hidden">Toggle navigation</span>
           </summary>
           <nav class="tasks-mobile-links" aria-label="Main navigation">
             <a href="index.html#home">Home</a>
             <a href="programs.html">Programs</a>
+            <a href="challenges.html">Challenge Hub</a>
             <a href="tasks.html" aria-current="page">Internship Tasks</a>
             <a href="roadmap.html">Internship Roadmap</a>
           </nav>
@@ -1080,7 +1085,7 @@
     <div class="container footer-main">
       <div class="footer-brand">
         <a class="brand brand-light" href="index.html#home">
-          <img class="brand-logo" src="./images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited">
+          <img class="brand-logo" src="./assets/images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited">
         </a>
         <p>Bridging Learning to Real-World Experience.</p>
       </div>
@@ -1106,15 +1111,7 @@
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
-  <script>
-    // The native details elements work without JavaScript; this keeps one brief open at a time in older browsers.
-    const taskBriefs = document.querySelectorAll('.task-details');
-    taskBriefs.forEach(brief => brief.addEventListener('toggle', () => {
-      if (!brief.open) return;
-      taskBriefs.forEach(otherBrief => {
-        if (otherBrief !== brief) otherBrief.open = false;
-      });
-    }));
-  </script>
+  <script src="./assets/js/tasks.js" defer></script>
+  <script src="./assets/js/theme.js" defer></script>
 </body>
 </html>
