@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your personalized TechBridge internship dashboard: track tasks, explore progress and learn modern web technologies.">
+  <meta name="theme-color" content="#071b35">
+  <link rel="icon" type="image/png" href="./assets/images/brand/favicon.png?v=2" sizes="64x64">
+  <title>Intern Dashboard | TechBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+  <link rel="stylesheet" href="./assets/css/dashboard.css">
+</head>
+<body class="dashboard-page" data-theme="dark">
+  <a class="dashboard-skip-link" href="#dashboard-main">Skip to dashboard</a>
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar" id="dashboard-sidebar" aria-label="Dashboard navigation">
+      <a class="dashboard-brand" href="index.html" aria-label="TechBridge home"><img src="./assets/images/brand/techbridge-logo.png" alt="TechBridge"></a>
+      <p class="sidebar-caption">INTERN WORKSPACE</p>
+      <nav class="dashboard-nav" aria-label="Dashboard sections">
+        <a class="dashboard-nav-link is-active" href="#overview" aria-current="page"><span aria-hidden="true">▦</span>Dashboard</a>
+        <a class="dashboard-nav-link" href="#progress"><span aria-hidden="true">◔</span>My Progress</a>
+        <a class="dashboard-nav-link" href="#tasks"><span aria-hidden="true">☷</span>Internship Tasks</a>
+        <a class="dashboard-nav-link" href="#technologies"><span aria-hidden="true">⌘</span>Technology Explorer</a>
+        <a class="dashboard-nav-link" href="challenges.html"><span aria-hidden="true">✳</span>Challenge Hub</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="dashboard-nav-link" href="index.html"><span aria-hidden="true">↗</span>Back to Website</a>
+        <div class="sidebar-profile"><span class="profile-avatar" aria-hidden="true">E</span><span><b>Emmanuel</b><small>Web Development Intern</small></span><span class="profile-online" aria-label="In progress"></span></div>
+      </div>
+    </aside>
+    <button class="dashboard-sidebar-backdrop" type="button" aria-label="Close dashboard navigation" hidden></button>
+
+    <div class="dashboard-content">
+      <header class="dashboard-topbar">
+        <button class="dashboard-menu-button" type="button" aria-label="Open dashboard navigation" aria-expanded="false" aria-controls="dashboard-sidebar"><span></span><span></span><span></span></button>
+        <div class="dashboard-breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><b>Dashboard</b></div>
+        <div class="dashboard-top-actions"><span class="dashboard-date" id="dashboard-date"></span><button class="theme-toggle dashboard-theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light</span></button></div>
+      </header>
+
+      <main id="dashboard-main" class="dashboard-main">
+        <section class="dashboard-welcome dashboard-panel" id="overview" data-reveal>
+          <div class="welcome-copy"><div class="dashboard-eyebrow"><span></span> YOUR INTERNSHIP WORKSPACE</div><h1>Welcome back, <em>Emmanuel.</em></h1><p>Keep building, keep learning. Your next step is ready when you are.</p><div class="welcome-meta"><span class="status-pill status-in-progress"><i></i> Internship in progress</span><span>Web Development Intern</span><span class="meta-divider" aria-hidden="true"></span><span>30-day practical programme</span></div></div>
+          <div class="welcome-current" id="current-task-card">
+            <div class="current-top"><span id="current-card-label">CURRENT TASK</span><span class="current-pulse" aria-hidden="true"></span></div>
+            <div class="current-number" id="current-task-number">06</div>
+            <h2 id="current-task-title">Build the Task Submission System</h2>
+            <p id="current-task-description">Create an interface through which interns can prepare and submit their task work.</p>
+            <div class="current-task-details"><span class="status-pill status-in-progress" id="current-task-status"><i></i> In Progress</span><span id="current-task-day">Introduced Day 19</span><span id="current-task-start-date">Start date not recorded</span></div>
+            <a class="dashboard-button dashboard-button-primary" id="current-task-action" data-action="continue" href="tasks.html#task-title-06">Continue Task <span aria-hidden="true">→</span></a>
+            <div class="current-suggestion" id="current-task-suggestion" hidden><span class="suggestion-label">SUGGESTED NEXT</span><b id="suggested-task-title"></b><p id="suggested-task-description"></p><button class="dashboard-button dashboard-button-subtle" id="suggested-task-start" type="button">Start this task <span aria-hidden="true">→</span></button></div>
+          </div>
+          <span class="welcome-orb welcome-orb-one" aria-hidden="true"></span><span class="welcome-orb welcome-orb-two" aria-hidden="true"></span>
+        </section>
+
+        <section class="internship-countdown dashboard-panel" id="internship-countdown" aria-label="Internship countdown" data-reveal>
+          <div class="countdown-copy"><div class="dashboard-eyebrow"><span></span> 30-DAY INTERNSHIP COUNTDOWN</div><h2 id="countdown-heading">Set your internship start date</h2><p id="countdown-message">Choose the programme start date to see your remaining days. No date has been assumed.</p></div>
+          <div class="countdown-value" aria-live="polite"><strong id="countdown-days">--</strong><span id="countdown-unit">days left</span></div>
+          <div class="countdown-controls"><label for="internship-start-date">Programme start date</label><div><input id="internship-start-date" type="date" aria-describedby="countdown-message"><button class="countdown-clear" id="clear-internship-date" type="button" hidden>Clear date</button></div></div>
+          <div class="countdown-track" role="progressbar" aria-label="Internship time elapsed" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" aria-valuetext="Choose a programme start date"><span id="countdown-fill"></span></div>
+        </section>
+
+        <section class="dashboard-stats" aria-label="Internship statistics" data-reveal>
+          <button class="stat-card" type="button" data-stat-target="all" aria-label="Show all internship tasks"><span class="stat-icon stat-icon-blue" aria-hidden="true">☷</span><span class="stat-label">Total tasks</span><strong data-stat="total">0</strong><small>Across your 30-day journey</small><span class="stat-corner" aria-hidden="true">↗</span></button>
+          <button class="stat-card" type="button" data-stat-target="completed" aria-label="Show completed internship tasks"><span class="stat-icon stat-icon-green" aria-hidden="true">✓</span><span class="stat-label">Completed</span><strong data-stat="completed">0</strong><small>Tasks you have finished</small><span class="stat-corner" aria-hidden="true">↗</span></button>
+          <button class="stat-card" type="button" data-stat-target="in-progress" aria-label="Show internship tasks in progress"><span class="stat-icon stat-icon-cyan" aria-hidden="true">◷</span><span class="stat-label">In progress</span><strong data-stat="in-progress">0</strong><small>Tasks currently underway</small><span class="stat-corner" aria-hidden="true">↗</span></button>
+          <button class="stat-card" type="button" data-stat-target="not-started" aria-label="Show internship tasks not started"><span class="stat-icon stat-icon-violet" aria-hidden="true">○</span><span class="stat-label">Not started</span><strong data-stat="not-started">0</strong><small>Tasks waiting to begin</small><span class="stat-corner" aria-hidden="true">↗</span></button>
+          <button class="stat-card" type="button" data-stat-target="progress" aria-label="View overall internship progress"><span class="stat-icon stat-icon-cyan" aria-hidden="true">◔</span><span class="stat-label">Overall progress</span><strong><span data-stat="percentage">0</span><span class="stat-percent">%</span></strong><small>Keep your momentum going</small><span class="stat-corner" aria-hidden="true">↗</span></button>
+        </section>
+
+        <section class="dashboard-section activity-section" id="activity" data-reveal>
+          <div class="section-title-row"><div><div class="dashboard-eyebrow"><span></span> INTERNSHIP ACTIVITY</div><h2>Learning, one day at a time.</h2><p>Your learning journey, one day at a time.</p></div><span class="activity-period">LAST 12 WEEKS</span></div>
+          <div class="activity-panel dashboard-panel">
+            <div class="activity-summary" aria-label="Activity summary">
+              <article class="activity-summary-card"><span class="activity-summary-icon activity-active-icon" aria-hidden="true">◷</span><div><span>ACTIVE DAYS</span><strong id="activity-active-days">0</strong></div></article>
+              <article class="activity-summary-card"><span class="activity-summary-icon activity-total-icon" aria-hidden="true">✳</span><div><span>ACTIVITIES</span><strong id="activity-total">0</strong></div></article>
+              <article class="activity-summary-card"><span class="activity-summary-icon activity-streak-icon" aria-hidden="true">↗</span><div><span>CURRENT STREAK</span><strong><span id="activity-streak">0</span><small> days</small></strong></div></article>
+            </div>
+            <div class="heatmap-scroll" aria-label="Intern activity heatmap for the last twelve weeks">
+              <div class="heatmap-months" id="heatmap-months" aria-hidden="true"></div>
+              <div class="heatmap-calendar"><div class="heatmap-weekday-labels" aria-hidden="true"><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span></div><div class="heatmap-grid" id="heatmap-grid" role="group" aria-label="Daily internship activity"></div></div>
+            </div>
+            <div class="heatmap-footer"><span class="heatmap-definition">A streak counts consecutive active dates. If today is inactive, it starts from yesterday.</span><div class="heatmap-legend" aria-label="Activity intensity legend"><span>Less</span><i class="heatmap-cell level-0" aria-hidden="true"></i><i class="heatmap-cell level-1" aria-hidden="true"></i><i class="heatmap-cell level-2" aria-hidden="true"></i><i class="heatmap-cell level-3" aria-hidden="true"></i><span>More</span></div></div>
+          </div>
+          <div class="heatmap-tooltip" id="heatmap-tooltip" role="tooltip" hidden></div>
+        </section>
+
+        <section class="dashboard-section progress-section" id="progress" data-reveal>
+          <div class="section-title-row"><div><div class="dashboard-eyebrow"><span></span> YOUR MOMENTUM</div><h2>Internship progress</h2><p>Every completed project brings you closer to a complete platform.</p></div><button class="dashboard-button dashboard-button-subtle" id="reset-progress" type="button">Reset progress</button></div>
+          <div class="progress-panel dashboard-panel"><div class="progress-main"><div class="progress-heading"><div><span class="progress-kicker">PROGRAMME COMPLETION</span><strong><span id="progress-percent">0</span><small>%</small></strong></div><div class="progress-count"><b><span id="progress-completed">0</span> <small>of</small> 8</b><span>tasks completed</span></div></div><div class="progress-track" role="progressbar" aria-label="Internship tasks completed" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progress-fill"></span></div><div class="progress-foot"><span><i class="legend-dot legend-done"></i><b id="progress-done-label">0 completed</b></span><span><i class="legend-dot legend-open"></i><b id="progress-left-label">8 remaining</b></span><span class="progress-milestone">30-day learning journey</span></div></div><div class="progress-side"><span class="progress-side-icon" aria-hidden="true">✦</span><b id="progress-message">A strong start.</b><span>Your progress is saved on this device.</span></div></div>
+        </section>
+
+        <section class="dashboard-section task-section" id="tasks" data-reveal>
+          <div class="section-title-row task-section-head"><div><div class="dashboard-eyebrow"><span></span> YOUR LEARNING PATH</div><h2>Internship task tracker</h2><p>Eight practical assignments, building from foundations to a complete platform.</p></div><a class="text-link" href="tasks.html">View full task briefs <span aria-hidden="true">↗</span></a></div>
+          <div class="task-toolbar"><div class="task-filters" role="group" aria-label="Filter tasks by status"><button class="task-filter is-selected" type="button" data-filter="all" aria-pressed="true">All <span data-filter-count="all">8</span></button><button class="task-filter" type="button" data-filter="completed" aria-pressed="false">Completed <span data-filter-count="completed">0</span></button><button class="task-filter" type="button" data-filter="in-progress" aria-pressed="false">In progress <span data-filter-count="in-progress">0</span></button><button class="task-filter" type="button" data-filter="not-started" aria-pressed="false">Not started <span data-filter-count="not-started">0</span></button></div><label class="task-search"><span aria-hidden="true">⌕</span><input id="task-search" type="search" placeholder="Search tasks" aria-label="Search tasks"></label></div>
+          <div id="task-list" class="task-list" aria-live="polite"></div>
+          <p class="task-empty" id="task-empty" hidden>No tasks match this filter. Try another status or search term.</p>
+        </section>
+
+        <section class="challenge-promo dashboard-panel" data-reveal>
+          <div class="challenge-promo-copy">
+            <div class="dashboard-eyebrow"><span></span> KEEP PRACTISING</div>
+            <h2>Take your skills to the <em>Challenge Hub.</em></h2>
+            <p>Explore eight practical briefs across Data Analytics and Web Development. Choose a challenge, work through the requirements and put your learning into practice.</p>
+            <a class="dashboard-button dashboard-button-primary" href="challenges.html">Explore challenges <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="challenge-preview" aria-label="Eight practical challenge briefs across two tracks">
+            <div class="preview-top"><span class="preview-icon">✳</span><span class="preview-status"><i></i> READY TO EXPLORE</span></div>
+            <strong>08</strong>
+            <b>Practical briefs</b>
+            <div class="preview-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="preview-tags"><span>Data Analytics</span><span>Web Development</span></div>
+          </div>
+          <span class="promo-glow" aria-hidden="true"></span>
+        </section>
+
+        <section class="dashboard-section modern-tech-section" id="technologies" data-reveal>
+          <div class="section-title-row"><div><div class="dashboard-eyebrow"><span></span> WHAT COMES NEXT</div><h2>Modern web technologies</h2><p>Get familiar with the tools and concepts used to build today's digital products.</p></div></div>
+          <div class="technology-cards">
+            <article class="technology-card"><span class="technology-mark mark-next">N</span><div><h3>Next.js</h3><p>A React framework with server rendering, static generation and routing built in.</p></div><a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" aria-label="Next.js official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-vue">V</span><div><h3>Vue.js</h3><p>A progressive framework for building reactive interfaces with reusable components.</p></div><a href="https://vuejs.org/guide/" target="_blank" rel="noopener noreferrer" aria-label="Vue.js official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-angular">A</span><div><h3>Angular</h3><p>A TypeScript-based platform for building structured, large-scale applications.</p></div><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" aria-label="Angular official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-backend">N</span><div><h3>Node.js</h3><p>A JavaScript runtime for building server-side applications and APIs.</p></div><a href="https://nodejs.org/en/learn/getting-started/introduction-to-nodejs" target="_blank" rel="noopener noreferrer" aria-label="Node.js official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-backend">Ex</span><div><h3>Express.js</h3><p>A lightweight Node.js framework for routing and handling web requests.</p></div><a href="https://expressjs.com/en/starter/hello-world.html" target="_blank" rel="noopener noreferrer" aria-label="Express.js official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-backend">Dj</span><div><h3>Django</h3><p>A Python web framework with tools for data-driven sites and applications.</p></div><a href="https://docs.djangoproject.com/en/stable/intro/overview/" target="_blank" rel="noopener noreferrer" aria-label="Django official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-backend">L</span><div><h3>Laravel</h3><p>A PHP framework that provides a structured foundation for web applications.</p></div><a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" aria-label="Laravel official documentation">↗</a></article>
+            <article class="technology-card"><span class="technology-mark mark-backend">&lt;/&gt;</span><div><h3>Backend development</h3><p>Server-side logic connects the frontend with APIs, databases and authentication.</p></div><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side" target="_blank" rel="noopener noreferrer" aria-label="MDN server-side development guide">↗</a></article>
+          </div>
+        </section>
+
+        <section class="dashboard-section explorer-section" data-reveal>
+          <div class="section-title-row"><div><div class="dashboard-eyebrow"><span></span> EXPLORE THE ECOSYSTEM</div><h2>Technology explorer</h2><p>Choose a topic for a quick overview and useful next steps.</p></div></div>
+          <div class="explorer-panel dashboard-panel"><div class="explorer-tabs" role="tablist" aria-label="Technology topics"><button class="explorer-tab is-active" type="button" role="tab" id="tab-next" aria-selected="true" aria-controls="explorer-content" data-tech="next">Next.js</button><button class="explorer-tab" type="button" role="tab" id="tab-vue" aria-selected="false" aria-controls="explorer-content" data-tech="vue" tabindex="-1">Vue.js</button><button class="explorer-tab" type="button" role="tab" id="tab-angular" aria-selected="false" aria-controls="explorer-content" data-tech="angular" tabindex="-1">Angular</button><button class="explorer-tab" type="button" role="tab" id="tab-backend" aria-selected="false" aria-controls="explorer-content" data-tech="backend" tabindex="-1">Backend development</button></div><div class="explorer-content" id="explorer-content" role="tabpanel" tabindex="0" aria-labelledby="tab-next"><div class="explorer-copy"><span class="explorer-label">FRAMEWORK · REACT ECOSYSTEM</span><h3 id="explorer-title">Build full-stack experiences with Next.js</h3><p id="explorer-description">Next.js is a React framework that adds routing and rendering options for production web apps. Teams can render pages on the server, generate static pages ahead of time, or combine approaches to suit the experience.</p><div class="explorer-usecases"><b>Common use cases</b><span id="explorer-usecases">Content-rich sites · E-commerce · Full-stack web apps</span></div><div class="explorer-tech-list" id="explorer-associated"><span>React</span><span>TypeScript</span><span>Node.js</span></div><a class="text-link" id="explorer-doc-link" href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer">Read the official documentation <span aria-hidden="true">↗</span></a></div><div class="explorer-visual" aria-hidden="true"><div class="tech-orbit tech-orbit-one"></div><div class="tech-orbit tech-orbit-two"></div><div class="tech-core" id="explorer-symbol">N</div><span class="tech-chip chip-one" id="explorer-chip-one">React</span><span class="tech-chip chip-two" id="explorer-chip-two">SSR</span><span class="tech-chip chip-three" id="explorer-chip-three">Static</span></div></div></div>
+        </section>
+        <footer class="dashboard-footer"><span>© <span id="dashboard-year"></span> TechBridge by Baselink Services Limited</span><a href="index.html">Return to TechBridge website <span aria-hidden="true">↗</span></a></footer>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="task-modal" id="task-modal" aria-labelledby="modal-title"><div class="modal-card"><button class="modal-close" type="button" aria-label="Close task details">×</button><div class="dashboard-eyebrow" id="modal-kicker"><span></span> TASK 01 · INTRODUCED DAY 1</div><h2 id="modal-title"></h2><p class="modal-description" id="modal-description"></p><div class="modal-status" id="modal-status"></div><section class="modal-detail-section"><h3>Task overview</h3><p id="modal-detail"></p></section><section class="modal-detail-section"><h3>Learning objectives</h3><ul id="modal-objectives"></ul></section><div class="modal-actions"><a class="dashboard-button dashboard-button-primary" id="modal-task-link" href="tasks.html">Open task brief <span aria-hidden="true">↗</span></a><button class="dashboard-button dashboard-button-subtle modal-mark-complete" id="modal-complete" type="button">Mark complete</button></div></div></dialog>
+  <div class="dashboard-toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="celebration-layer" id="celebration-layer" aria-hidden="true"></div>
+  <script src="./assets/js/theme.js"></script>
+  <script src="./assets/js/dashboard.js"></script>
+</body>
+</html>

@@ -5,9 +5,10 @@ function readTheme() {
   try {
     return window.localStorage.getItem(themeStorageKey)
       || window.localStorage.getItem('techbridge-challenge-theme')
+      || document.body.dataset.theme
       || 'light';
   } catch {
-    return 'light';
+    return document.body.dataset.theme || 'light';
   }
 }
 

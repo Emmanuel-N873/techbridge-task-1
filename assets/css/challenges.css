@@ -1,4 +1,4 @@
-.challenges-page { --challenge-navy: #071b35; --challenge-navy-light: #0b2546; --challenge-blue: #2878f0; --challenge-cyan: #55c7f4; }
+﻿.challenges-page { --challenge-navy: #071b35; --challenge-navy-light: #0b2546; --challenge-blue: #2878f0; --challenge-cyan: #55c7f4; }
 .challenge-hero { position: relative; display: grid; min-height: clamp(690px,calc(100svh - 140px),960px); overflow: hidden; isolation: isolate; align-items: center; color: #fff; background: radial-gradient(ellipse at 78% 48%,rgba(40,120,240,.32),transparent 39%),radial-gradient(ellipse at 16% 8%,rgba(85,199,244,.12),transparent 34%),linear-gradient(112deg,#041326 0%,#071b35 48%,#0a2b50 100%); }
 .challenge-hero::before { position: absolute; z-index: -1; inset: 0 0 0 36%; background: radial-gradient(ellipse at 58% 53%,transparent 26%,rgba(85,199,244,.14) 26.08%,rgba(85,199,244,.14) 26.18%,transparent 26.3%,transparent 40%,rgba(40,120,240,.15) 40.08%,rgba(40,120,240,.15) 40.18%,transparent 40.3%,transparent 53%,rgba(85,199,244,.08) 53.08%,rgba(85,199,244,.08) 53.18%,transparent 53.3%),radial-gradient(circle at 58% 53%,rgba(85,199,244,.7) 0 3px,transparent 4px),radial-gradient(ellipse at 58% 53%,rgba(40,120,240,.25),transparent 44%); content: ""; opacity: .78; pointer-events: none; transform: rotate(-12deg) scale(1.08); }
 .challenge-hero::after { position: absolute; z-index: -1; inset: 0; background-image: linear-gradient(rgba(129,177,231,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(129,177,231,.1) 1px,transparent 1px); background-size: 64px 64px; content: ""; opacity: .25; mask-image: linear-gradient(90deg,transparent 2%,#000 70%,transparent); pointer-events: none; }
@@ -141,16 +141,16 @@
 .challenges-page[data-theme="dark"] .challenge-dialog-results { border-color: #294968; }
 .challenges-page[data-theme="dark"] .challenge-modal-close { border-color: #355372; background: #102b49; color: #d5e8fa; }
 .challenges-page[data-theme="dark"] .site-header { border-color: #1c3856; background: #091d34; }
-.challenges-page[data-theme="dark"] .primary-nav > a:not(.button) { color: #d3e3f4; }
-.challenges-page[data-theme="dark"] .primary-nav > a[aria-current="page"] { color: #65b8ff; }
-.challenges-page[data-theme="dark"] .primary-nav > a:not(.button):hover { color: #65b8ff; }
+.challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button) { color: #d3e3f4; }
+.challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a[aria-current="page"] { color: #65b8ff; }
+.challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):hover { color: #65b8ff; }
 .challenges-page[data-theme="dark"] .announcement { background: #102b49; color: #c7d8eb; }
 .challenges-page[data-theme="dark"] .challenge-empty { border-color: #355372; }
 @media (max-width: 1024px) {
   .challenges-page[data-theme="dark"] .primary-nav { border-color: #25415f; background: #091d34; }
-  .challenges-page[data-theme="dark"] .primary-nav > a:not(.button) { background: transparent; }
-  .challenges-page[data-theme="dark"] .primary-nav > a:not(.button):hover,
-  .challenges-page[data-theme="dark"] .primary-nav > a:not(.button):focus-visible { background: #142f4d; }
+  .challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button) { background: transparent; }
+  .challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):hover,
+  .challenges-page[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):focus-visible { background: #142f4d; }
 }
 .challenges-page .site-footer { margin-top: 0; }
 @media (max-width: 1024px) {

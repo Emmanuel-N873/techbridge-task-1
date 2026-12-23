@@ -21,11 +21,15 @@
 .theme-toggle:hover { transform: translateY(-1px); border-color: #6b88ad; background: #172843; }
 .theme-toggle:focus-visible { outline: 3px solid #55c7f4; outline-offset: 3px; }
 .theme-toggle-icon { font-size: 15px; line-height: 1; }
-.nav-wrap { column-gap: clamp(36px, 5vw, 88px); }
-.primary-nav { gap: clamp(14px, 1.15vw, 22px); font-size: 13px; }
-.tasks-desktop-nav { gap: clamp(14px, 1.15vw, 22px); font-size: 13px; }
-.primary-nav .theme-toggle,
-.tasks-desktop-nav .theme-toggle { flex: 0 0 auto; }
+.nav-wrap { column-gap: clamp(20px, 2.4vw, 38px); }
+.primary-nav,.tasks-desktop-nav { gap: clamp(8px, .75vw, 14px); font-size: 12px; }
+.nav-links-group { display:flex; align-items:center; gap:clamp(8px,.75vw,14px); white-space:nowrap; }
+.nav-links-group > a { flex:0 0 auto; white-space:nowrap; }
+.nav-pages-group { margin-left:3px; padding-left:clamp(9px,1vw,15px); border-left:1px solid #dce6f1; }
+.nav-actions-group { display:flex; flex:0 0 auto; align-items:center; gap:8px; margin-left:3px; }
+.primary-nav .nav-actions-group .button,.tasks-desktop-apply { min-height:40px; padding-inline:13px; font-size:12px; }
+.primary-nav .theme-toggle,.tasks-desktop-nav .theme-toggle { flex:0 0 auto; }
+.tasks-desktop-apply { display:inline-flex; }
 .tasks-mobile-links .theme-toggle { margin: 3px 9px 0; }
 
 body[data-theme="dark"] { color: #dce8f5; background: #081a2e; }
@@ -34,15 +38,16 @@ body[data-theme="dark"] .announcement a { color: #70c6ff; }
 body[data-theme="dark"] .site-header { border-color: #1c3856; background: rgba(7,23,42,.96); }
 body[data-theme="dark"] .primary-nav,
 body[data-theme="dark"] .tasks-desktop-nav { color: #d3e3f4; }
-body[data-theme="dark"] .primary-nav > a:not(.button),
-body[data-theme="dark"] .tasks-desktop-nav > a { color: #d3e3f4; }
-body[data-theme="dark"] .primary-nav > a[aria-current="page"],
-body[data-theme="dark"] .tasks-desktop-nav > a[aria-current="page"] { color: #75caff; }
+body[data-theme="dark"] .nav-pages-group { border-color:#25415f; }
+body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button),
+body[data-theme="dark"] .tasks-desktop-nav .nav-links-group > a { color: #d3e3f4; }
+body[data-theme="dark"] .primary-nav .nav-links-group > a[aria-current="page"],
+body[data-theme="dark"] .tasks-desktop-nav .nav-links-group > a[aria-current="page"] { color: #75caff; }
 body[data-theme="dark"] .primary-nav.is-open,
 body[data-theme="dark"] .tasks-mobile-links { border-color: #25415f; background: #091d34; }
-body[data-theme="dark"] .primary-nav > a:not(.button) { background: transparent; }
-body[data-theme="dark"] .primary-nav > a:not(.button):hover,
-body[data-theme="dark"] .primary-nav > a:not(.button):focus-visible,
+body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button) { background: transparent; }
+body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):hover,
+body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):focus-visible,
 body[data-theme="dark"] .tasks-mobile-links a:hover,
 body[data-theme="dark"] .tasks-mobile-links a:focus-visible { background: #142f4d; color: #75caff; }
 body[data-theme="dark"] .tasks-mobile-links a { color: #d3e3f4; }
@@ -151,9 +156,9 @@ body[data-theme="light"].roadmap-page .announcement { background: #eaf4ff; color
 body[data-theme="light"].roadmap-page .announcement a { color: #1264d9; }
 body[data-theme="light"].roadmap-page .site-header { border-color: #e4ebf3; background: rgba(255,255,255,.96); }
 body[data-theme="light"].roadmap-page .primary-nav { color: #4d5f75; }
-body[data-theme="light"].roadmap-page .primary-nav > a:not(.button) { color: #4d5f75; }
-body[data-theme="light"].roadmap-page .primary-nav > a[aria-current="page"],
-body[data-theme="light"].roadmap-page .primary-nav > a:hover { color: #2878f0; }
+body[data-theme="light"].roadmap-page .primary-nav .nav-links-group > a:not(.button) { color: #4d5f75; }
+body[data-theme="light"].roadmap-page .primary-nav .nav-links-group > a[aria-current="page"],
+body[data-theme="light"].roadmap-page .primary-nav .nav-links-group > a:hover { color: #2878f0; }
 body[data-theme="light"].roadmap-page .roadmap-hero { background: radial-gradient(ellipse at 76% 48%,rgba(73,151,222,.14),transparent 38%),linear-gradient(112deg,#f4f8fc,#eaf3fc); }
 body[data-theme="light"].roadmap-page .roadmap-hero h1 { color: #102d4d; }
 body[data-theme="light"].roadmap-page .roadmap-intro { color: #526980; }
@@ -191,10 +196,10 @@ body[data-theme="light"].roadmap-page .roadmap-cta-panel h2 { color: #173451; }
 body[data-theme="light"].roadmap-page .roadmap-cta-panel p { color: #526980; }
 @media (max-width: 1024px) {
   body[data-theme="dark"] .primary-nav { border-color: #25415f; background: #091d34; }
-  body[data-theme="dark"] .primary-nav > a:not(.button) { background: transparent; }
-  body[data-theme="dark"] .primary-nav > a:not(.button):hover,
-  body[data-theme="dark"] .primary-nav > a:not(.button):focus-visible { background: #142f4d; }
+  body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button) { background: transparent; }
+  body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):hover,
+  body[data-theme="dark"] .primary-nav .nav-links-group > a:not(.button):focus-visible { background: #142f4d; }
   body[data-theme="light"].roadmap-page .primary-nav { background: #fff; }
-  body[data-theme="light"].roadmap-page .primary-nav > a:not(.button) { background: #fff; }
-  body[data-theme="light"].roadmap-page .primary-nav > a:not(.button):hover { background: #edf5ff; }
+  body[data-theme="light"].roadmap-page .primary-nav .nav-links-group > a:not(.button) { background: #fff; }
+  body[data-theme="light"].roadmap-page .primary-nav .nav-links-group > a:not(.button):hover { background: #edf5ff; }
 }
