@@ -231,3 +231,18 @@
   .roadmap-route { stroke-dashoffset: 0; }
   .roadmap-preview { opacity: 1; transform: none; }
 }
+
+/* Improve readability of roadmap labels, counts and descriptions. */
+.roadmap-overline,.roadmap-hero-meta,.track-option-copy small,.roadmap-view-label,
+.roadmap-task-count,.day-track-heading,.day-track-list li,.day-track-note,
+.milestone-label-kicker,.milestone-label-title,.milestone-label-day,
+.roadmap-preview-top,.roadmap-preview p,.roadmap-preview-difficulty,
+.roadmap-detail-top > p,.roadmap-detail-track,.roadmap-detail-day,
+.roadmap-detail-difficulty,.roadmap-end-note,.roadmap-footer-bottom { font-size:12px; }
+@media (max-width:700px) {
+  .day-track-heading,.day-track-list li,.milestone-label-kicker,.milestone-label-title,
+  .milestone-label-day,.roadmap-preview-top,.roadmap-preview-difficulty { font-size:10px; }
+  .roadmap-overline,.roadmap-task-count,.day-track-note,.roadmap-end-note,
+  .roadmap-footer-bottom { font-size:11px; }
+  .roadmap-detail-description { font-size:14px; }
+}

@@ -209,3 +209,16 @@
   .challenges-page *, .challenges-page *::before, .challenges-page *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .challenge-dialog { animation: none; }
 }
+
+/* Raise compact challenge metadata to a readable, consistent UI scale. */
+.challenge-track-tags span,.track-overview-kicker,.track-overview-card li,
+.challenge-index,.challenge-track,.challenge-category,.challenge-difficulty,
+.challenge-outcome strong,.challenge-dialog-kicker,.challenge-dialog-section h3,
+.challenge-dialog-section li,.challenge-progress-heading,.challenge-summary .challenge-progress > p { font-size:12px; }
+@media (max-width:700px) {
+  .challenge-overline { font-size:11px; }
+  .challenge-track-tags span,.challenge-index,.challenge-track,.challenge-category,
+  .challenge-difficulty,.challenge-outcome strong,.challenge-dialog-kicker,
+  .challenge-dialog-section h3,.challenge-dialog-section li,.challenge-progress-heading,
+  .challenge-summary .challenge-progress > p { font-size:11px; }
+}

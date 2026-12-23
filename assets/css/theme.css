@@ -22,11 +22,13 @@
 .theme-toggle:focus-visible { outline: 3px solid #55c7f4; outline-offset: 3px; }
 .theme-toggle-icon { font-size: 15px; line-height: 1; }
 .nav-wrap { column-gap: clamp(20px, 2.4vw, 38px); }
-.primary-nav,.tasks-desktop-nav { gap: clamp(8px, .75vw, 14px); font-size: 12px; }
-.nav-links-group { display:flex; align-items:center; gap:clamp(8px,.75vw,14px); white-space:nowrap; }
+.primary-nav,.tasks-desktop-nav { gap:clamp(14px,1vw,18px); font-size:12px; }
+.nav-links-group { display:flex; align-items:center; gap:clamp(14px,1.1vw,18px); white-space:nowrap; }
 .nav-links-group > a { flex:0 0 auto; white-space:nowrap; }
-.nav-pages-group { margin-left:3px; padding-left:clamp(9px,1vw,15px); border-left:1px solid #dce6f1; }
-.nav-actions-group { display:flex; flex:0 0 auto; align-items:center; gap:8px; margin-left:3px; }
+.primary-nav .nav-links-group > a,.tasks-desktop-nav .nav-links-group > a { padding:8px 4px; border-radius:6px; transition:color .2s,background-color .2s; }
+.primary-nav .nav-links-group > a:hover,.primary-nav .nav-links-group > a:focus-visible,.tasks-desktop-nav .nav-links-group > a:hover,.tasks-desktop-nav .nav-links-group > a:focus-visible { background:rgba(40,120,240,.07); }
+.nav-pages-group { margin-left:5px; padding-left:clamp(15px,1.35vw,22px); border-left:1px solid #cbd8e7; }
+.nav-actions-group { display:flex; flex:0 0 auto; align-items:center; gap:12px; margin-left:5px; }
 .primary-nav .nav-actions-group .button,.tasks-desktop-apply { min-height:40px; padding-inline:13px; font-size:12px; }
 .primary-nav .theme-toggle,.tasks-desktop-nav .theme-toggle { flex:0 0 auto; }
 .tasks-desktop-apply { display:inline-flex; }
@@ -114,7 +116,7 @@ body[data-theme="dark"] .challenge-theme-toggle { color: #f1f5fb; }
   .mobile-header-actions,
   .tasks-mobile-actions { gap: 6px; }
   .mobile-header-actions .mobile-header-theme-toggle,
-  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 36px; gap: 4px; padding-inline: 8px; font-size: 10px; }
+  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 36px; gap: 4px; padding-inline: 8px; font-size: 11px; }
   .mobile-header-actions .theme-toggle-icon,
   .tasks-mobile-actions .theme-toggle-icon { font-size: 12px; }
 }
@@ -127,9 +129,9 @@ body[data-theme="dark"] .challenge-theme-toggle { color: #f1f5fb; }
   .mobile-header-actions,
   .tasks-mobile-actions { gap: 4px; }
   .mobile-header-actions .mobile-apply,
-  .tasks-mobile-actions .tasks-mobile-apply { min-width: 88px; min-height: 38px; gap: 5px; padding-inline: 7px; font-size: 10px; }
+  .tasks-mobile-actions .tasks-mobile-apply { min-width: 88px; min-height: 38px; gap: 5px; padding-inline: 7px; font-size: 11px; }
   .mobile-header-actions .mobile-header-theme-toggle,
-  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 34px; gap: 3px; padding-inline: 6px; font-size: 10px; }
+  .tasks-mobile-actions .tasks-mobile-theme-toggle { min-height: 34px; gap: 3px; padding-inline: 6px; font-size: 11px; }
   .mobile-header-actions .theme-toggle-icon,
   .tasks-mobile-actions .theme-toggle-icon { font-size: 11px; }
   .menu-toggle,
@@ -138,7 +140,7 @@ body[data-theme="dark"] .challenge-theme-toggle { color: #f1f5fb; }
 @media (max-width: 350px) {
   .brand-logo { width: 98px; }
   .mobile-header-actions .mobile-apply,
-  .tasks-mobile-actions .tasks-mobile-apply { min-width: 82px; min-height: 36px; padding-inline: 5px; font-size: 10px; }
+  .tasks-mobile-actions .tasks-mobile-apply { min-width: 82px; min-height: 36px; padding-inline: 5px; font-size: 11px; }
   .menu-toggle,
   .tasks-mobile-nav > summary { width: 38px; height: 38px; }
 }

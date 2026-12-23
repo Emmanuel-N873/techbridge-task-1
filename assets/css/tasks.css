@@ -218,3 +218,12 @@ body[data-theme="light"].tasks-page .tasks-closing-actions .button-outline-light
   .tasks-page *, .tasks-page *::before, .tasks-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .task-brief { transition: none; }
 }
+
+/* Readable task metadata and supporting labels across the internship page. */
+.journey-summary-footer,.tasks-hero-foot,.task-day,.difficulty-badge,.task-tags span,
+.brief-guidance-label,.technology-group > b { font-size:12px; }
+@media (max-width:700px) {
+  .tasks-hero-foot { font-size:11px; letter-spacing:.04em; }
+  .task-day,.difficulty-badge,.task-tags span,.technology-group > b { font-size:11px; }
+  .brief-guidance-label { font-size:11px !important; }
+}
